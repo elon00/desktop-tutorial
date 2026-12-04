@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms desktop_tutorial_reentrancy_blocked
+#print axioms desktop_tutorial_underpaid_rejected
+#print axioms desktop_tutorial_zero_owner_rejected
+#print axioms desktop_tutorial_mint_preserves_cap
+#print axioms desktop_tutorial_mint_conserves_supply_diff
+end LeanVerify
